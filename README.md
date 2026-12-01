@@ -79,6 +79,11 @@ Todos dentro de `index.html`, en orden de aparición.
 **Pestaña "Para empresas"**: portada con la muestra de informe, banda azul
 del problema, cómo trabajo, por qué a mí y contacto.
 
+**El enlace para empresas es `marcasc.vercel.app/empresas`.** Es el que se
+manda a RR.HH., a consultoras o en LinkedIn: tiene su propia vista previa
+(habla de evaluación psicolaboral, no de asesorías) y abre la portada
+directo en la pestaña "Para empresas". Está en `empresas.html`.
+
 ## Decisiones que conviene no "arreglar"
 
 **No hay precios en la página, y es a propósito.** La estrategia es evaluar al
